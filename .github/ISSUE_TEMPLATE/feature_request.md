@@ -7,22 +7,24 @@ assignees: ''
 
 ---
 
-# Ziel
+# Goal
 
-**Als**  
-**möchte ich**  
-**und**  
-**damit**  
+**As a**  
+**I want to**  
+**and**  
+**so that**  
 
-# Beschreibung
+# Description
 
 
-# Akzeptanzkriterien
+
+# Acceptance Criteria
 - [ ] 1.  
 - [ ] 2.  
 
-# Offene Fragen
-Frage | Antwort | Wer/Wann
+# Open Questions
+
+Question | Answer | Who/When
 -------- | -------- | --------
-Inhalt   | Inhalt   | Inhalt
-Inhalt   | Inhalt   | Inhalt
+Content  | Content  | Content
+Content  | Content  | Content
