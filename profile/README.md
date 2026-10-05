@@ -13,6 +13,7 @@ The publishing process creates a clear separation between internal collaboration
 
 The publish service which Nextcloud Collectives calls via REST starts building the static websites and places them where a webserver e.g. nginx can serve them. The publish service consists of two parts which interact via a message broker. It receives build jobs via Rest, validates them and then enqueues them in the message broker. The ssg-worker listens on the message queue and when a build arrives, downloads the resources from NC Collective and builds a static website using the ssg-library. After that it moves the previously built static website to a specified webserver and notifies Nextcloud Collectives about success/failure.
 
+
 The publish service can be deployed with a docker compose file offering an easy way via replica sets to spawn as much ssg-workers as needed to supply also lager setups with multiple Nextcloud instances using the same publish service. Isolating the build process into ssg-library with its templates makes building directly inside Nextcloud Collectives an option for small Nextcloud deployments.
 
 
@@ -35,13 +36,12 @@ Since the project is  microservice architecture is going to be implemented as a 
 <br/>
 <br/>
 
-### funded by
 <a href="https://www.bmftr.bund.de/">
-  <img width="300" alt="BMFTR Logo" src="https://github.com/user-attachments/assets/98751248-d8cc-405d-9b2d-bd031ac7047d" />
+  <img width="600" alt="BMFTR_en_Web_RGB_gef_durch" src="https://github.com/user-attachments/assets/bac4c745-ad45-4812-9961-6ada5347df01" />
 </a>
 
 <br/>
 
 <a href="https://www.prototypefund.de/">
-  <img width="300" alt="Prototype Fund Logo" src="https://github.com/user-attachments/assets/ab533ff8-7cff-4428-b834-430857863acd" />
+  <img width="300" alt="Hoch_Hell_EN" src="https://github.com/user-attachments/assets/e92ce3d1-5599-42fb-82f1-6f880a679552" />
 </a>
