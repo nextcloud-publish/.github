@@ -11,10 +11,10 @@ The publishing process creates a clear separation between internal collaboration
 
 ### Technical description
 
-The publish service which Nextcloud Collectives calls via REST starts building the static websites and places them where a webserver e.g. nginx can serve them. The publish service consists of two parts which interact via a message broker. It receives build jobs via Rest, validates them and then enqueues them in the message broker. The ssg-worker listens on the message queue and when a build arrives, downloads the resources from NC Collective and builds a static website using the ssg-library. After that it moves the previously built static website to a specified webserver and notifies Nextcloud Collectives about success/failure.
+The publish service which Nextcloud Collectives calls via REST starts building the static websites and places them where a webserver e.g. nginx can serve them. The publish service consists of two parts which interact via a message broker. It receives build jobs via Rest, validates them and then enqueues them in the message broker. The publish-worker listens on the message queue and when a build arrives, downloads the resources from NC Collective and builds a static website using the ssg-library. After that it moves the previously built static website to a specified webserver and notifies Nextcloud Collectives about success/failure.
 
 
-The publish service can be deployed with a docker compose file offering an easy way via replica sets to spawn as much ssg-workers as needed to supply also lager setups with multiple Nextcloud instances using the same publish service. Isolating the build process into ssg-library with its templates makes building directly inside Nextcloud Collectives an option for small Nextcloud deployments.
+The publish service can be deployed with a docker compose file offering an easy way via replica sets to spawn as much publish-workers as needed to supply also lager setups with multiple Nextcloud instances using the same publish service. Isolating the build process into ssg-library with its templates makes building directly inside Nextcloud Collectives an option for small Nextcloud deployments.
 
 
 <br/>
@@ -29,7 +29,7 @@ Since the project is  microservice architecture is going to be implemented as a 
 
 [Publish API](https://github.com/nextcloud-publish/publish) - Symfony php app providing a rest api receiving build jobs from NC collectives. Main repo of this project providing also docs and docker compose setup which can be used for deployment. [latest state](https://github.com/nextcloud-publish/publish/pull/35)
 
-[SSG Worker](https://github.com/nextcloud-publish/ssg-worker) - Symfony php app building static websites using ssg-library. [latest state](https://github.com/nextcloud-publish/ssg-worker/pull/17)
+[Publish Worker](https://github.com/nextcloud-publish/publish-worker) - Symfony php app building static websites using ssg-library. [latest state](https://github.com/nextcloud-publish/ssg-worker/pull/17)
 
 
 
