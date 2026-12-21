@@ -17,8 +17,7 @@ The publish service which Nextcloud Collectives calls via REST starts building t
 
 The publish service can be deployed with a docker compose file offering an easy way via replica sets to spawn as much publish-workers as needed to supply also lager setups with multiple Nextcloud instances using the same publish service. Isolating the build process into ssg-library with its templates makes building directly inside Nextcloud Collectives an option for small Nextcloud deployments.
 
-
-<a href="https://github.com/nextcloud-publish/publish">
+<a href="https://github.com/nextcloud-publish/publish/wiki/Deploy-publish">
 <img width="600" alt="" src="https://github.com/user-attachments/assets/82aa558c-f1d2-4bd4-aec6-2cede649f72a" />
 </a>
 
