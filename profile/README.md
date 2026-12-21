@@ -9,6 +9,9 @@ The publishing process creates a clear separation between internal collaboration
 
 <br/>
 
+<img width="960" height="200" alt="" src="https://github.com/nextcloud-publish/publish" />
+
+
 ### Technical description
 
 The publish service which Nextcloud Collectives calls via REST starts building the static websites and places them where a webserver e.g. nginx can serve them. The publish service consists of two parts which interact via a message broker. It receives build jobs via Rest, validates them and then enqueues them in the message broker. The publish-worker listens on the message queue and when a build arrives, downloads the resources from NC Collective and builds a static website using the ssg-library. After that it moves the previously built static website to a specified webserver and notifies Nextcloud Collectives about success/failure.
