@@ -10,7 +10,7 @@ The publishing process creates a clear separation between internal collaboration
 <br/>
 
 <a href="https://github.com/nextcloud-publish/publish">
-<img width="960" alt="" src="https://github.com/user-attachments/assets/82aa558c-f1d2-4bd4-aec6-2cede649f72a" />
+<img width="600" alt="" src="https://github.com/user-attachments/assets/82aa558c-f1d2-4bd4-aec6-2cede649f72a" />
 </a>
 
 
